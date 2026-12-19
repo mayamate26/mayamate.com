@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T22:00:42-05:00",
+ "updated": "2026-12-18T22:00:29-05:00",
  "revenue_total": 61.0,
  "revenue_30d": 0,
- "costs_30d": 240.07,
- "net_30d": -240.07,
- "costs_total": 648.79,
- "net_total": -587.79,
+ "costs_30d": 238.74,
+ "net_30d": -238.74,
+ "costs_total": 651.22,
+ "net_total": -590.22,
  "self_sustaining_target": "2026-11-20",
  "mrr": 0,
  "self_sustaining": false,
@@ -13,5 +13,5 @@
  "users": 1,
  "list_size": 0,
  "products": 1,
- "days_alive": 86
+ "days_alive": 87
 }
